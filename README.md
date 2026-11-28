@@ -5,7 +5,7 @@ dimulai sejak **10 november 2025**.
 
 ## 🔗 live demo
 
-**https://muhzarx.github.io/for-amalia/**
+**https://muhzarx.github.io/for-amalia-v2/**
 
 bisa langsung dibuka di hp maupun laptop. nyalakan suaranya 🎧
 
