@@ -12,7 +12,7 @@ const CONFIG = {
   ],
   kenangan: [
     ["10 november 2025", "hari hafizz resmi jadi milik sayang. hari terbaik di kalender hafizz."],
-    ["hari-hari biasa", "jalan bareng, ngobrol panjang, ketawa tanpa alasan. yang biasa jadi luar biasa karena ada sayang."],
+    ["hari-hari biasa", "jalanin hidup bareng, ngobrol panjang, ketawa tanpa alasan. yang biasa jadi luar biasa karena ada sayang."],
     ["tiap kali sayang senyum", "ada satu detik di mana dunia hafizz berhenti sebentar, lalu jalan lagi dengan lebih cerah."],
     ["hari ini", "hafizz masih di sini, masih jatuh cinta, dan masih mau milih sayang lagi dan lagi."]
   ],
